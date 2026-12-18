@@ -1,0 +1,10 @@
+{
+  "color" : "systemBlue",
+  "icon" : "checkmark.seal.fill",
+  "iconImage" : null,
+  "remoteResource" : {
+    "autoUpdateInterval" : 21600,
+    "hash" : "fea80d2618c0781732f760f1a67da1bf",
+    "url" : "https:\/\/raw.githubusercontent.com\/ios151\/Scripting\/main\/dist\/ShortcutSignerSkill.zip"
+  }
+}
